@@ -1,0 +1,90 @@
+@import url(https://fonts.google.com/specimen/Montserrat);
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f2ebe3;
+  min-width: 375px;
+  max-width: 1440px;
+  font-size: 20px;
+}
+main {
+  padding: 40px;
+}
+.perfume-container {
+  background-color: #f8f6f0;
+  max-width: 350px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.perfume-container img {
+  width: 100%;
+}
+
+.perfume-content {
+  padding: 30px;
+}
+
+h5 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: #6c7289;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-family: "Fraunces", serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #1c232b;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-family: "Montserrat", sans-serif;
+  font-size: 17px;
+  color: #6c7289;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+.price {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+}
+.new-price {
+  font-family: "Fraunces", serif;
+  font-size: 30px;
+  color: #3c8067;
+  margin-right: 20px;
+}
+.old-price {
+  font-family: "Fraunces", serif;
+  color: #6c7289;
+  text-decoration: line-through;
+  font-size: 14px;
+}
+
+.button button {
+  background-color: #3c8067;
+  color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 18px;
+  display: flex;
+  border: 1px solid #ffffff;
+}
+.button button img {
+  width: 17px;
+  height: 17px;
+  margin-right: 10px;
+}
